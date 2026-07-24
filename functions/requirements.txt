@@ -1,0 +1,8 @@
+firebase-functions
+firebase-admin
+flask
+functions-framework
+PyJWT
+bcrypt
+pyotp
+cryptography

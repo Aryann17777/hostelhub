@@ -1,0 +1,8 @@
+# Python virtual environments and bytecode
+functions/venv/
+venv/
+**/__pycache__/
+*.pyc
+
+# Local Firebase configuration/cache
+.firebase/
